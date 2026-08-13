@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.7275/adwhiz",
+  "description": "Read-only MCP access to your DEXUN AdWhiz account: ad accounts, AI recommendations, savings.",
+  "websiteUrl": "https://www.7275.com",
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.7275.com/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@dexun/adwhiz-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ADWHIZ_API_KEY",
+          "description": "Your AdWhiz API key (dxk_live_...). Generate one at https://app.7275.com/settings#api-keys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

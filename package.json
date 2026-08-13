@@ -1,0 +1,30 @@
+{
+  "name": "@dexun/adwhiz-mcp",
+  "version": "0.2.0",
+  "mcpName": "com.7275/adwhiz",
+  "description": "MCP server that lets Claude Desktop / Cursor talk to your DEXUN AdWhiz account. Lists ad accounts, surfaces AI recommendations, reports savings — all through your existing API key.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "adwhiz-mcp": "src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "ad-management",
+    "google-ads",
+    "meta-ads",
+    "tiktok-ads"
+  ],
+  "license": "MIT",
+  "author": "DEXUN INC <service@7275.com>",
+  "homepage": "https://www.7275.com/en/mcp-guide"
+}
